@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340">
+  <title>ve - a vim-style editor written in Odin</title>
+  <rect width="1280" height="340" rx="14" fill="#1b1e2c"/>
+  <text x="22" y="40" fill="#363B50" font-size="22" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">~</text><text x="22" y="70" fill="#363B50" font-size="22" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">~</text><text x="22" y="100" fill="#363B50" font-size="22" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">~</text><text x="22" y="130" fill="#363B50" font-size="22" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">~</text><text x="22" y="160" fill="#363B50" font-size="22" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">~</text><text x="22" y="190" fill="#363B50" font-size="22" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">~</text><text x="22" y="220" fill="#363B50" font-size="22" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">~</text><text x="22" y="250" fill="#363B50" font-size="22" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">~</text><text x="22" y="280" fill="#363B50" font-size="22" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">~</text>
+  <g transform="translate(70 18) scale(0.52)">
+  <defs>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B2F42"/>
+      <stop offset="1" stop-color="#1b1e2c"/>
+    </linearGradient>
+    <linearGradient id="moss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8A9862"/>
+      <stop offset="1" stop-color="#68744A"/>
+    </linearGradient>
+    <linearGradient id="bone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8d5cf"/>
+      <stop offset="1" stop-color="#bfbcb7"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B39460"/>
+      <stop offset="1" stop-color="#8F7548"/>
+    </linearGradient>
+  </defs>
+
+  <!-- rune stone: a hexagon with a brass rim -->
+  <polygon points="256,14 466,135 466,377 256,498 46,377 46,135" fill="#11131d"/>
+  <polygon points="256,30 452,143 452,369 256,482 60,369 60,143" fill="url(#stone)" stroke="#363B50" stroke-width="6"/>
+  <polygon points="256,58 428,157 428,355 256,454 84,355 84,157" fill="none" stroke="url(#brass)" stroke-width="8"/>
+
+  <g transform="translate(256 262) scale(0.95) translate(-266 -261)">
+    <!-- drop shadow -->
+    <g transform="translate(7 9)" fill="#0b0c13">
+      <polygon points="120,170 174,170 200,282 226,170 280,170 216,352 184,352"/>
+      <rect x="290" y="160" width="122" height="202"/>
+    </g>
+
+    <!-- v: a spear point (Gungnir) in moss -->
+    <polygon points="120,170 174,170 200,282 226,170 280,170 216,352 184,352"
+             fill="url(#moss)" stroke="#11131d" stroke-width="6" stroke-linejoin="miter"/>
+    <polygon points="132,178 168,178 200,300 200,340 190,344" fill="#A3B07A" opacity="0.35"/>
+
+    <!-- the block cursor, sitting on the e like in a terminal -->
+    <rect x="290" y="160" width="122" height="202" fill="url(#brass)" stroke="#11131d" stroke-width="6"/>
+    <rect x="296" y="166" width="110" height="10" fill="#C9AD7A" opacity="0.5"/>
+
+    <!-- e: angular, cut like a rune, drawn in the background color -->
+    <path d="M318 262 H384 V218 L364 198 H338 L318 218 V302 L338 322 H384"
+          fill="none" stroke="#1b1e2c" stroke-width="30" stroke-linejoin="miter"/>
+  </g>
+
+  </g>
+  <text x="400" y="122" fill="#bfbcb7" font-size="56" font-weight="bold" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">a vim-style editor</text>
+  <text x="400" y="182" fill="#bfbcb7" font-size="56" font-weight="bold" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">written in <tspan fill="#8F7548">Odin</tspan></text>
+  <text x="402" y="232" fill="#4E5259" font-size="22" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">// themes in json, yaml, and scheme</text>
+  <rect x="400" y="252" width="14" height="28" fill="#bfbcb7"/>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="20">
+    <rect x="0" y="294" width="1280" height="32" fill="#232637"/>
+    <rect x="0" y="294" width="112" height="32" fill="#446B6E"/>
+    <text x="16" y="317" fill="#1b1e2c" font-weight="bold">NORMAL</text>
+    <text x="128" y="317" fill="#bfbcb7">README.md</text>
+    <text x="1256" y="317" fill="#bfbcb7" text-anchor="end" xml:space="preserve">odin   1:1   All</text>
+    <text x="16" y="337" fill="#858380" font-size="16">:help</text>
+  </g>
+</svg>
